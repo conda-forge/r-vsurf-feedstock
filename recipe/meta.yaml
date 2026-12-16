@@ -3,7 +3,7 @@
 
 package:
   name: r-vsurf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c3b20cede3d19ec4e15e76ec03f94864f8ff6d19bce0462d349d7f945b7068c5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
